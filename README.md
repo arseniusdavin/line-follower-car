@@ -14,9 +14,9 @@ The sketches use different pins, and they do not all read the sensors the same w
 
 `lesson-snippets` holds short pieces of code to explain the logic in class. They are not complete sketches and will not compile on their own.
 
-## Status
+## AI help
 
-I cleaned up the code for this repo. The complete sketches compile, but they have not been tested on the real hardware since then.
+I wrote this project with help from AI.
 
 ## License
 
