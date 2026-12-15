@@ -1,6 +1,6 @@
 # Line Follower Car
 
-A car that drives itself. Two IR sensors look for a line on the floor and the car steers to stay on it, with no phone or remote control. I use it to teach how a robot senses, decides and moves.
+A car that drives itself. Two IR sensors look for a line on the floor and the car steers to stay on it, with no phone or remote control. I use it to teach how a robot senses, decides and moves. I built my first line following car in 2019; this is a newer version made for my classes.
 
 It has two motors and an L298N motor driver. For a car that you drive from a phone, see my esp32-cardboard-car project.
 
